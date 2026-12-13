@@ -2,7 +2,7 @@
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/WhatTFF/badge.svg)](https://hub.xerj.org/contributors/WhatTFF)
 
-I'm a 17-year-old developer from Norway building open-source desktop and mobile tools. Passionate about native Linux tooling, system utilities, and clean user experiences.
+I'm a 17-year-old from Norway building open-source desktop and mobile tools. I care about native Linux tooling, system utilities, and clean user experiences.
 
 ---
 
@@ -28,10 +28,6 @@ I'm a 17-year-old developer from Norway building open-source desktop and mobile 
 - Built with **Flutter & Dart**.
 - Helps build intentional digital habits with friction-based blockers (wait or write).
 - Completely free, open source, and offline without user tracking or accounts.
-
-#### [linux-ajazz-ak820-pro-app](https://github.com/WhatTFF/linux-ajazz-ak820-pro-app) (Deprecated)
-> Previous Rust & Tauri companion app for the AK820 Pro keyboard screen.
-- Development stopped. Superseded by the native GTK3 version ([AK820 Screen Studio](https://github.com/WhatTFF/linux-ajazz-ak820-pro-gtk)).
 
 ---
 
