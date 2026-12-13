@@ -16,18 +16,18 @@ I'm a 17-year-old from Norway building open-source desktop and mobile tools. I c
 
 ### Projects
 
+#### [Unplug](https://github.com/WhatTFF/Unplug)
+> Mindful screen-time management and app lock for Android.
+- Built with **Flutter & Dart**.
+- Helps build intentional digital habits with friction-based blockers (wait or write).
+- Completely free, open source, and offline without user tracking or accounts.
+
 #### [AK820 Screen Studio](https://github.com/WhatTFF/linux-ajazz-ak820-pro-gtk)
 > Native Linux control app for the AJAZZ / Epomaker AK820 Pro keyboard screen.
 - Written in **Rust & GTK3**.
 - Upload custom GIFs, videos, images, and text to the 0.85" 128×128 keyboard screen.
 - Automatic clock synchronization and procedural animation support.
 - Pre-packaged for RPM, DEB, and AppImage.
-
-#### [Unplug](https://github.com/WhatTFF/Unplug)
-> Mindful screen-time management and app lock for Android.
-- Built with **Flutter & Dart**.
-- Helps build intentional digital habits with friction-based blockers (wait or write).
-- Completely free, open source, and offline without user tracking or accounts.
 
 ---
 
