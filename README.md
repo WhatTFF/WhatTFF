@@ -2,7 +2,7 @@
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/WhatTFF/badge.svg)](https://hub.xerj.org/contributors/WhatTFF)
 
-I'm a 17-year-old from Norway building open-source desktop and mobile tools. I care about native Linux tooling, system utilities, and clean user experiences.
+I'm an 18-year-old from Norway building open-source desktop and mobile tools. I care about native Linux tooling, system utilities, and clean user experiences.
 
 ---
 
